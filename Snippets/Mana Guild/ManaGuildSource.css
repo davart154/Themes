@@ -24,7 +24,7 @@
 .guilds_pog62O .scroller_5dqHTG {
   margin-top: calc(var(--custom-app-top-bar-height) * -1);
   padding-top: var(--custom-app-top-bar-height) !important;
-  mask: linear-gradient(transparent, hsl(var(--black-hsl) / .1) var(--space-20), var(--black) var(--space-32), var(--black) calc(100% - var(--space-16)), transparent);
+  mask: linear-gradient(transparent, hsl(var(--black-hsl) / .1) calc(var(--custom-app-top-bar-height) * .625), var(--black) var(--custom-app-top-bar-height), var(--black) calc(100% - var(--space-16)), transparent);
   &::-webkit-scrollbar-track {
     margin-top: var(--custom-app-top-bar-height);
     margin-bottom: var(--space-16);

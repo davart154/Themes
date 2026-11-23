@@ -214,6 +214,9 @@
   content: unset;
 }
 
+/* Titlebar */
+
+/* Sidebar */
 li.containerDefault_Wx6SnQ > div:first-child:not(:only-child) {
   position: unset;
   &:before {
@@ -1603,6 +1606,10 @@ li.containerDefault_Wx6SnQ > div:first-child:not(:only-child) {
 }
 .badge_4guu7- {
   text-transform: none;
+}
+
+.tabBar_lg7KTV {
+  background: transparent;
 }
 
 .guildTooltipWrapper__-eZlF {

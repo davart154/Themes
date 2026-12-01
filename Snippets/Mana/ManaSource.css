@@ -506,6 +506,7 @@ li.containerDefault_Wx6SnQ > div:first-child:not(:only-child) {
   align-items: center;
   border-radius: var(--radius-round);
   box-shadow: unset;
+  box-sizing: border-box;
   color: var(--white);
   display: flex;
   font-size: 12px;

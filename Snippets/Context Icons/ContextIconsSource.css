@@ -19,7 +19,7 @@
 [id^="message-reminder-"]:before {
   content: unset;
 }
-.item_M3qk4j:has(.icon_M3qk4j, .poggermodeIcon_bd9912, .container_VhFsFg, .sliderContainer_6wXI3L, .standaloneRadioIndicator_oJuRbG, img):before {
+.item_M3qk4j:has(.icon_M3qk4j, .poggermodeIcon_CcBJXE, .container_VhFsFg, .sliderContainer_6wXI3L, .standaloneRadioIndicator_oJuRbG, img):before {
   content: unset;
 }
 :is([id^="settings-menu-vencord"], [id^="settings-menu-Vencord Settings--vencord"]):before {

@@ -25,6 +25,9 @@
 .item_M3qk4j:has(.icon_M3qk4j, .poggermodeIcon_bd9912, .container_VhFsFg, .sliderContainer_6wXI3L, .standaloneRadioIndicator_oJuRbG, img):before {
   content: unset;
 }
+[id^="game-profile-communities-locale-filter"]:before {
+  content: unset;
+}
 :is([id^="settings-menu-vencord"], [id^="settings-menu-Vencord Settings--vencord"]):before {
   content: unset;
 }
@@ -278,6 +281,9 @@
 #gdm-context-mark-channel-read:before {
   mask-image: var(--maskIcon-chatCheck);
 }
+#gdm-context-open-in-new-tab:before {
+  mask-image: var(--maskIcon-browserPlus);
+}
 #gdm-context-favorite-channel {
   &:before {
     mask-image: var(--maskIcon-starOutline);
@@ -285,6 +291,9 @@
   &.colorDanger_M3qk4j:before {
     mask-image: var(--maskIcon-star);
   }
+}
+[id^="gdm-context-favorite-channel-"]:before {
+  content: unset;
 }
 #gdm-context-instant-invites:before {
   mask-image: var(--maskIcon-link);
@@ -391,6 +400,9 @@
 /* Profile Bot */
 :is(#user-bot-profile-overflow-menu-view-profile, #user-bot-profile-overflow-menu-view-main-profile, #user-bot-profile-overflow-menu-view-server-profile):before {
   mask-image: var(--maskIcon-user);
+}
+#user-bot-profile-overflow-menu-share-profile:before {
+  mask-image: var(--maskIcon-share);
 }
 #user-bot-profile-overflow-menu-ignore:before {
   mask-image: var(--maskIcon-eyeSlash);
@@ -805,6 +817,12 @@
     mask-image: var(--maskIcon-star);
   }
 }
+[id^="user-context-favorite-channel-"]:before {
+  content: unset;
+}
+#user-context-open-in-new-tab:before {
+  mask-image: var(--maskIcon-browserPlus);
+}
 #user-context-user-profile:before {
   mask-image: var(--maskIcon-user);
 }
@@ -994,6 +1012,18 @@
 [id^="user-context-vc-pin-dm--p"]:before, [id^="gdm-context-vc-pin-dm--p"]:before {
   content: unset;
 }
+#vc-pindms-header-menu-vc-pindms-edit-category:before {
+  mask-image: var(--maskIcon-pencil);
+}
+#vc-pindms-header-menu-vc-pindms-move-category-up:before {
+  mask-image: var(--maskIcon-arrowLargeUp);
+}
+#vc-pindms-header-menu-vc-pindms-move-category-down:before {
+  mask-image: var(--maskIcon-arrowLargeDown);
+}
+#vc-pindms-header-menu-vc-pindms-delete-category:before {
+  mask-image: var(--maskIcon-trash);
+}
 
 #expression-picker-emote-cloner:before {
   mask-image: var(--maskIcon-copy);
@@ -1053,6 +1083,9 @@
 }
 [id="settings-menu-Vencord Settings"]:before {
   mask-image: var(--maskIcon-settings);
+}
+[id^="settings-menu-experiments_sidebar_item-"]:before {
+  content: unset;
 }
 
 #vc-toolbox-notifications:before {
